@@ -1,0 +1,722 @@
+
+
+/* ==========================================================
+   BEAUTIFUL DOMINICAN PLACES
+   PREMIUM TOURISM WEBSITE
+   PROFESSIONAL RESPONSIVE DESIGN
+========================================================== */
+
+/* 1. CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #04588E;
+    background: #f7faf8;
+    line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* PALETA DE COLORES */
+
+:root {
+    --verde-principal: #087f5b;
+    --verde-oscuro: #164b3a;
+    --verde-profundo: #103b30;
+    --verde-claro: #eaf5ef;
+    --gris-texto: #65756d;
+    --blanco: #ffffff;
+    --borde: #e3ece6;
+    --sombra: 0 12px 35px rgba(24, 65, 45, .09);
+}
+
+/* ==========================================================
+   2. SECCIONES PRINCIPALES
+========================================================== */
+
+.about-section {
+    position: relative;
+    width: 100%;
+    padding: 75px 6%;
+    margin: 0 auto;
+
+    background: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #f2f8f4 100%
+    );
+
+    overflow: hidden;
+}
+
+/* Separación visual entre eventos */
+
+.about-section + .about-section {
+    border-top: 1px solid var(--borde);
+}
+
+/* ==========================================================
+   3. CONTENEDOR DE IMÁGENES
+========================================================== */
+
+.about-container {
+    position: relative;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto 45px;
+}
+
+/* IMAGEN PRINCIPAL */
+
+.about-image {
+    position: relative;
+    width: 100%;
+    height: 410px;
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 18px 45px rgba(15, 55, 38, .17);
+}
+
+.about-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(0, 35, 25, .35),
+        transparent 60%
+    );
+
+    pointer-events: none;
+}
+
+.about-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform .8s ease;
+}
+
+.about-image:hover img {
+    transform: scale(1.06);
+}
+
+/* ==========================================================
+   4. INSIGNIA SOBRE LA IMAGEN
+========================================================== */
+
+.about-badge {
+    position: absolute;
+    bottom: 65px;
+    left: max(20px, calc((100% - 1200px) / 2));
+
+    z-index: 5;
+
+    padding: 16px 25px;
+
+    color: white;
+    background: rgba(5, 112, 78, .94);
+
+    border: 1px solid rgba(255,255,255,.3);
+    border-radius: 12px;
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 8px 25px rgba(0,0,0,.18);
+}
+
+.about-badge span {
+    display: block;
+
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.about-badge p {
+    margin-top: 5px;
+
+    color: white;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* ==========================================================
+   5. CONTENIDO INFORMATIVO
+========================================================== */
+
+.about-content {
+    max-width: 1150px;
+    width: 100%;
+    margin: 0 auto;
+
+    padding: 15px 0 30px;
+
+    animation: aparecer .8s ease both;
+}
+
+/* SUBTÍTULO */
+
+.about-subtitle {
+    display: inline-block;
+
+    margin-bottom: 15px;
+
+    color: var(--verde-principal);
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+/* TÍTULO PRINCIPAL */
+
+.about-content h1 {
+    margin: 25px 0 15px;
+
+    color: var(--verde-oscuro);
+
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+/* TÍTULOS SECUNDARIOS */
+
+.about-content h2 {
+    margin: 22px 0 18px;
+
+    color: var(--verde-oscuro);
+
+    font-size: 29px;
+    font-weight: 800;
+    line-height: 1.35;
+}
+
+/* TEXTO COMPLEMENTARIO */
+
+.about-content h2 em {
+    display: block;
+
+    margin-top: 12px;
+
+    color: #72847a;
+
+    font-size: 16px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.8;
+}
+
+/* SUBTÍTULOS */
+
+.about-content h3 {
+    margin-bottom: 8px;
+
+    color: var(--verde-principal);
+
+    font-size: 16px;
+    font-weight: 750;
+}
+
+/* PÁRRAFOS */
+
+.about-content p {
+    margin: 15px 0;
+
+    color: var(--gris-texto);
+
+    font-size: 14px;
+    line-height: 1.95;
+    text-align: justify;
+}
+
+/* DESCRIPCIONES */
+
+.about-description {
+    color: #53685d;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* ==========================================================
+   6. LISTAS DE INFORMACIÓN TURÍSTICA
+========================================================== */
+
+.about-content ul {
+    margin: 22px 0;
+    padding: 22px 28px;
+
+    background: #ffffff;
+
+    border: 1px solid var(--borde);
+    border-left: 4px solid var(--verde-principal);
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 18px rgba(0,0,0,.035);
+}
+
+.about-content li {
+    margin-bottom: 13px;
+    padding-left: 7px;
+
+    color: #586b61;
+
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.about-content li:last-child {
+    margin-bottom: 0;
+}
+
+.about-content li::marker {
+    color: var(--verde-principal);
+}
+
+/* ==========================================================
+   7. TARJETAS DE BENEFICIOS
+========================================================== */
+
+.about-features {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+
+    margin: 35px 0;
+}
+
+.about-feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+
+    padding: 22px;
+
+    background: var(--blanco);
+
+    border: 1px solid var(--borde);
+    border-radius: 14px;
+
+    box-shadow: 0 5px 18px rgba(20, 60, 40, .05);
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
+}
+
+.about-feature:hover {
+    transform: translateY(-6px);
+
+    border-color: #a8d8c4;
+
+    box-shadow: var(--sombra);
+}
+
+/* NÚMEROS */
+
+.about-feature span {
+    min-width: 43px;
+    height: 43px;
+
+    display: grid;
+    place-items: center;
+
+    color: var(--verde-principal);
+    background: var(--verde-claro);
+
+    border-radius: 11px;
+
+    font-size: 15px;
+    font-weight: 800;
+}
+
+/* TEXTO DE TARJETAS */
+
+.about-feature p {
+    margin: 0;
+
+    color: var(--gris-texto);
+    font-size: 13px;
+    line-height: 1.7;
+    text-align: left;
+}
+
+/* ==========================================================
+   8. GALERÍA DE FOTOGRAFÍAS
+========================================================== */
+
+.text-aligt {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+
+    margin: 35px 0;
+    padding: 17px;
+
+    background: white;
+
+    border: 1px solid var(--borde);
+    border-radius: 16px;
+
+    box-shadow: var(--sombra);
+}
+
+.text-aligt img {
+    display: block;
+
+    width: 100%;
+    height: 180px;
+
+    object-fit: cover;
+
+    border-radius: 11px;
+
+    cursor: pointer;
+
+    transition:
+        transform .4s ease,
+        filter .4s ease,
+        box-shadow .4s ease;
+}
+
+.text-aligt img:hover {
+    transform: scale(1.035);
+
+    filter: saturate(1.15);
+
+    box-shadow: 0 10px 25px rgba(0,0,0,.17);
+}
+
+/* ==========================================================
+   9. BOTÓN DE NAVEGACIÓN
+========================================================== */
+
+.about-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    margin-top: 22px;
+    padding: 15px 30px;
+
+    color: white;
+    background: var(--verde-principal);
+
+    border: 1px solid var(--verde-principal);
+    border-radius: 8px;
+
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: 750;
+    letter-spacing: .5px;
+
+    box-shadow: 0 8px 20px rgba(8, 127, 91, .18);
+
+    transition:
+        background .3s ease,
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+.about-button:hover {
+    color: white;
+    background: var(--verde-profundo);
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 12px 25px rgba(8, 127, 91, .25);
+}
+
+/* ==========================================================
+   10. EFECTOS DE ENTRADA
+========================================================== */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================================
+   11. TABLETAS
+========================================================== */
+
+@media (max-width: 900px) {
+
+    .about-section {
+        padding: 55px 5%;
+    }
+
+    .about-image {
+        height: 330px;
+    }
+
+    .about-content h2 {
+        font-size: 25px;
+    }
+
+    .about-content h1 {
+        font-size: 21px;
+    }
+
+    .text-aligt {
+        gap: 11px;
+    }
+
+    .text-aligt img {
+        height: 145px;
+    }
+
+    .about-features {
+        gap: 13px;
+    }
+}
+
+/* ==========================================================
+   12. TELÉFONOS MÓVILES
+========================================================== */
+
+@media (max-width: 650px) {
+
+    .about-section {
+        padding: 40px 5%;
+    }
+
+    .about-container {
+        margin-bottom: 35px;
+    }
+
+    .about-image {
+        height: 260px;
+        border-radius: 14px;
+    }
+
+    .about-badge {
+        bottom: 48px;
+        left: 7%;
+        padding: 12px 17px;
+    }
+
+    .about-badge span {
+        font-size: 23px;
+    }
+
+    .about-content {
+        padding-top: 5px;
+    }
+
+    .about-content h1 {
+        font-size: 20px;
+    }
+
+    .about-content h2 {
+        font-size: 23px;
+    }
+
+    .about-content h2 em {
+        font-size: 15px;
+    }
+
+    .about-content p {
+        font-size: 13px;
+        text-align: left;
+    }
+
+    .about-content ul {
+        padding: 18px 24px;
+    }
+
+    .about-content li {
+        font-size: 13px;
+    }
+
+    .about-features {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .about-feature {
+        padding: 17px;
+    }
+
+    .text-aligt {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        padding: 11px;
+    }
+
+    .text-aligt img {
+        height: 125px;
+    }
+
+    .about-button {
+        width: 100%;
+        padding: 14px 20px;
+    }
+}
+
+/* ==========================================================
+   13. PANTALLAS PEQUEÑAS
+========================================================== */
+
+@media (max-width: 380px) {
+
+    .about-image {
+        height: 220px;
+    }
+
+    .about-content h2 {
+        font-size: 21px;
+    }
+
+    .text-aligt img {
+        height: 105px;
+    }
+
+    .about-badge span {
+        font-size: 20px;
+    }
+}
+
+/* ==========================================================
+   14. ACCESIBILIDAD
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* ==========================================================
+   FIN DEL DISEÑO
+   BEAUTIFUL DOMINICAN PLACES
+========================================================== */
+
+/* Catálogo de 6 imágenes: 3 arriba y 3 abajo, centrado */
+.text-aligt {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 90%;
+    max-width: 1050px;
+    margin: 35px auto;
+    box-sizing: border-box;
+}
+
+/* Tamaño uniforme para las 6 imágenes */
+.text-aligt img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.18);
+    transition: transform 0.3s ease;
+    display: block;
+}
+
+/* Efecto al pasar el cursor */
+.text-aligt img:hover {
+    transform: scale(1.05);
+}
+
+/* Adaptación en pantallas medianas y pequeñas */
+@media (max-width: 768px) {
+    .text-aligt {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .text-aligt {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ==========================================================
+   FIN DEL DISEÑO
+   BEAUTIFUL DOMINICAN PLACES
+========================================================== */
+
+/* Catálogo de 6 imágenes centrado en la página */
+.text-aligt {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 100%;
+    max-width: 1020px;
+    margin: 35px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+    justify-content: center;
+}
+
+/* Tamaño uniforme de cada imagen */
+.text-aligt img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.18);
+    transition: transform 0.3s ease;
+    display: block;
+}
+
+/* Efecto al pasar el cursor */
+.text-aligt img:hover {
+    transform: scale(1.05);
+}
+
+/* Adaptación en pantallas medianas y pequeñas */
+@media (max-width: 768px) {
+    .text-aligt {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .text-aligt {
+        grid-template-columns: 1fr;
+    }
+}

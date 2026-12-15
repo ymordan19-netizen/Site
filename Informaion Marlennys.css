@@ -1,0 +1,423 @@
+
+/* =========================================
+   ABOUT OUR TOURIST GUIDE
+   DISEÑO PROFESIONAL Y MODERNO
+========================================= */
+
+.about-section {
+    position: relative;
+    padding: 110px 7%;
+    background: linear-gradient(135deg, #f8faf8, #eef5f1);
+    overflow: hidden;
+}
+
+/* DECORACION DE FONDO */
+
+.about-section::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: rgba(22, 139, 115, 0.06);
+    border-radius: 50%;
+    top: -150px;
+    left: -100px;
+}
+
+.about-section::after {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    background: rgba(22, 139, 115, 0.05);
+    border-radius: 50%;
+    bottom: -130px;
+    right: -80px;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.about-container {
+    position: relative;
+    z-index: 2;
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    align-items: center;
+    gap: 85px;
+}
+
+/* =========================================
+   IMAGEN
+========================================= */
+
+.about-image {
+    position: relative;
+    padding: 0 20px 20px 0;
+}
+
+.about-image::before {
+    content: "";
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    width: 100%;
+    height: 100%;
+    border: 2px solid #168b73;
+    border-radius: 16px;
+    z-index: -1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 570px;
+    object-fit: cover;
+    display: block;
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.13);
+    transition: transform 0.6s ease, box-shadow 0.6s ease;
+}
+
+.about-image:hover img {
+    transform: scale(1.025);
+    box-shadow: 0 25px 55px rgba(0, 0, 0, 0.18);
+}
+
+/* ETIQUETA FLOTANTE */
+
+.about-badge {
+    position: absolute;
+    bottom: 45px;
+    right: -15px;
+    background: #ffffff;
+    padding: 25px 32px;
+    border-radius: 12px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+    border-left: 4px solid #168b73;
+    transition: transform 0.4s ease;
+}
+
+.about-badge:hover {
+    transform: translateY(-7px);
+}
+
+.about-badge span {
+    display: block;
+    font-size: 32px;
+    font-weight: 800;
+    color: #168b73;
+}
+
+.about-badge p {
+    margin: 6px 0 0;
+    color: #666;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+/* =========================================
+   CONTENIDO
+========================================= */
+
+.about-content {
+    padding: 15px 0;
+}
+
+/* SUBTITULO */
+
+.about-subtitle {
+    display: inline-block;
+    color: #168b73;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.about-content h2 {
+    font-size: clamp(32px, 4vw, 47px);
+    line-height: 1.18;
+    font-weight: 800;
+    color: #183b36;
+    margin: 0 0 25px;
+    letter-spacing: -1.5px;
+}
+
+.about-content h2 em {
+    color: #168b73;
+    font-family: Georgia, serif;
+    font-weight: 500;
+}
+
+/* DESCRIPCION */
+
+.about-description {
+    color: #66736e;
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+/* =========================================
+   BENEFICIOS
+========================================= */
+
+.about-features {
+    margin-top: 35px;
+}
+
+.about-feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid #dce5df;
+    transition: padding-left 0.35s ease;
+}
+
+.about-feature:hover {
+    padding-left: 10px;
+}
+
+/* ICONOS */
+
+.about-feature span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 43px;
+    height: 43px;
+    background: #e0f2eb;
+    border-radius: 12px;
+    font-size: 19px;
+    color: #168b73;
+    transition: all 0.35s ease;
+}
+
+.about-feature:hover span {
+    background: #168b73;
+    color: #ffffff;
+    transform: rotate(8deg);
+}
+
+.about-feature h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #183b36;
+    margin: 0 0 7px;
+}
+
+.about-feature p {
+    font-size: 13px;
+    color: #78847e;
+    margin: 0;
+    line-height: 1.8;
+}
+
+/* =========================================
+   BOTON
+========================================= */
+
+.about-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 35px;
+    padding: 16px 32px;
+    background: linear-gradient(135deg, #168b73, #105f50);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    border-radius: 50px;
+    box-shadow: 0 8px 22px rgba(22, 139, 115, 0.22);
+    transition: all 0.35s ease;
+}
+
+.about-button:hover {
+    background: linear-gradient(135deg, #105f50, #0b443b);
+    transform: translateY(-5px);
+    box-shadow: 0 14px 28px rgba(22, 139, 115, 0.3);
+}
+
+/* =========================================
+   ANIMACION DE ENTRADA
+========================================= */
+
+@keyframes aboutFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.about-content {
+    animation: aboutFadeUp 1s ease both;
+}
+
+.about-image {
+    animation: aboutFadeUp 0.8s ease both;
+}
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 950px) {
+
+    .about-section {
+        padding: 85px 6%;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 45px;
+    }
+
+    .about-image img {
+        height: 480px;
+    }
+
+    .about-content h2 {
+        font-size: 35px;
+    }
+
+    .about-badge {
+        right: -5px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE - MOVILES
+========================================= */
+
+@media (max-width: 700px) {
+
+    .about-section {
+        padding: 70px 6%;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .about-image {
+        padding: 0 10px 15px 0;
+    }
+
+    .about-image img {
+        height: 390px;
+    }
+
+    .about-badge {
+        right: 0;
+        bottom: 30px;
+        padding: 18px 23px;
+    }
+
+    .about-badge span {
+        font-size: 27px;
+    }
+
+    .about-content h2 {
+        font-size: 34px;
+    }
+
+}
+
+/* =========================================
+   RESPONSIVE - PANTALLAS PEQUEÑAS
+========================================= */
+
+@media (max-width: 420px) {
+
+    .about-section {
+        padding: 55px 5%;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    .about-content h2 {
+        font-size: 29px;
+    }
+
+    .about-subtitle {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .about-feature {
+        gap: 13px;
+    }
+
+    .about-button {
+        width: 100%;
+        padding: 15px 20px;
+    }
+
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+    .about-section *,
+    .about-section *::before,
+    .about-section *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* Catálogo de 6 imágenes centrado y más grande */
+.catalogo-hospitales {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+/* Imágenes grandes y uniformes */
+.catalogo-hospitales img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.16);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: block;
+}
+
+/* Efecto suave al pasar el cursor */
+.catalogo-hospitales img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.24);
+}
+
+/* Adaptación en tablets y celulares */
+@media (max-width: 768px) {
+    .catalogo-hospitales {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .catalogo-hospitales {
+        grid-template-columns: 1fr;
+    }
+}
